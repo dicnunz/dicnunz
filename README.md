@@ -2,9 +2,9 @@
 
 **[Weather at a Distance](https://github.com/dicnunz/weather-at-a-distance)** · [Full-size prints](https://github.com/dicnunz/weather-at-a-distance/releases/tag/v1.0.0)
 
-I built a Swift renderer with Codex. One [Metal shader](https://github.com/dicnunz/weather-at-a-distance/blob/main/Sources/Weather/Landscape.metal#L57) draws all three landscapes, including the reflections and grain.
+I built a Swift renderer with Codex. One [Metal shader](https://github.com/dicnunz/weather-at-a-distance/blob/main/Sources/Weather/Landscape.metal#L57) draws all three landscapes, down to the grain.
 
-### In the browser
+### [Interactive projects](https://dicnunz.github.io/demos/)
 
 **[Mars Stereo](https://dicnunz.github.io/demos/mars-stereo/)** · A boulder shifts 49.875 pixels between Spirit’s two cameras. That puts it about 4.62 m ahead. Pick another rock or rotate the [reconstructed terrain](https://github.com/dicnunz/mars-stereo).
 
@@ -16,6 +16,6 @@ I built a Swift renderer with Codex. One [Metal shader](https://github.com/dicnu
 
 ### Merged contributions
 
-I fixed [how Bifrost reports the end of a streamed tool call](https://github.com/maximhq/bifrost/pull/3640) and [how Booklogr finds a book by its ISBN-10 or ISBN-13](https://github.com/Mozzo1000/booklogr/pull/95).
+I fixed [stop reasons for streamed tool calls in Bifrost](https://github.com/maximhq/bifrost/pull/3640) and [ISBN matching in Booklogr](https://github.com/Mozzo1000/booklogr/pull/95).
 
 [Website](https://dicnunz.github.io/) · [LinkedIn](https://www.linkedin.com/in/nicdunz/)
