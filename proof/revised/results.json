@@ -1,0 +1,123 @@
+{
+  "pin": {
+    "sha256": "16a4aa2671c97aa4a74d239c595d8c394951cc8ac1c9ed463a65042d9a482c37",
+    "stateRoot": "sha256-d2afb2d22f750e25266a84c2225f0fb50652322487a9f1b413cbf6d5d67ebb28"
+  },
+  "limits": {
+    "hits": 1,
+    "bytes": 256
+  },
+  "results": [
+    {
+      "id": "handoff",
+      "status": "source-missing",
+      "rank": null,
+      "excerpts": [
+        {
+          "rank": 1,
+          "source": "handbook/export.md",
+          "locator": "lines 1-6",
+          "start": 0,
+          "end": 256,
+          "excerpt": "source: handbook/export.md\nlocator: lines 1-6\n\n# Receipt export for a local audit\n\nUse knolo receipt export to copy one query from your audit directory into a portable file.\nKeep the original caller fields when the auditor is authorized to review them.\nCho",
+          "visible": false,
+          "clipped": false
+        }
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_87e6cff3db884e098b83d4fd",
+        "byteSha256": "16a4aa2671c97aa4a74d239c595d8c394951cc8ac1c9ed463a65042d9a482c37",
+        "stateRoot": "sha256-d2afb2d22f750e25266a84c2225f0fb50652322487a9f1b413cbf6d5d67ebb28",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-7af0925a48735b61246298a1e6fe491929c2084774e879fc7313fc46795aa970",
+        "pack": {
+          "byteSha256": "16a4aa2671c97aa4a74d239c595d8c394951cc8ac1c9ed463a65042d9a482c37",
+          "stateRoot": "sha256-d2afb2d22f750e25266a84c2225f0fb50652322487a9f1b413cbf6d5d67ebb28"
+        }
+      }
+    },
+    {
+      "id": "freshness",
+      "status": "clipped",
+      "rank": null,
+      "excerpts": [
+        {
+          "rank": 1,
+          "source": "handbook/freshness.md",
+          "locator": "lines 1-8",
+          "start": 0,
+          "end": 256,
+          "excerpt": "source: handbook/freshness.md\nlocator: lines 1-8\n\n# Check source freshness\n\nThe pin can still match after a source edit.\nA publisher may rebuild an index between two requests. A reader who has only the exported image can confirm its identity, but cannot in",
+          "visible": false,
+          "clipped": true
+        }
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_2f8b1b69a47e46e08e2f1b9f",
+        "byteSha256": "16a4aa2671c97aa4a74d239c595d8c394951cc8ac1c9ed463a65042d9a482c37",
+        "stateRoot": "sha256-d2afb2d22f750e25266a84c2225f0fb50652322487a9f1b413cbf6d5d67ebb28",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-1e26d4a7a207db55adc1fab57497f40a89c872233048db4c06c7fa80ed77e646",
+        "pack": {
+          "byteSha256": "16a4aa2671c97aa4a74d239c595d8c394951cc8ac1c9ed463a65042d9a482c37",
+          "stateRoot": "sha256-d2afb2d22f750e25266a84c2225f0fb50652322487a9f1b413cbf6d5d67ebb28"
+        }
+      }
+    },
+    {
+      "id": "citation",
+      "status": "visible",
+      "rank": 1,
+      "excerpts": [
+        {
+          "rank": 1,
+          "source": "handbook/citation.md",
+          "locator": "lines 1-8",
+          "start": 0,
+          "end": 256,
+          "excerpt": "source: handbook/citation.md\nlocator: lines 1-8\n\n# Cite the evidence\n\nA citation binds the bundle bytes and the image pin.\nIt does not certify your answer.\nCheck what the returned text actually says before quoting it.\n\nRun knolo receipt cite with the bundl",
+          "visible": true,
+          "clipped": false
+        }
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_5ecc8a006b764c6c8b73b0c8",
+        "byteSha256": "16a4aa2671c97aa4a74d239c595d8c394951cc8ac1c9ed463a65042d9a482c37",
+        "stateRoot": "sha256-d2afb2d22f750e25266a84c2225f0fb50652322487a9f1b413cbf6d5d67ebb28",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-b46845f856b6cb91c5286964da12cde0eae8cc3d4570564f0563d9271a9c78df",
+        "pack": {
+          "byteSha256": "16a4aa2671c97aa4a74d239c595d8c394951cc8ac1c9ed463a65042d9a482c37",
+          "stateRoot": "sha256-d2afb2d22f750e25266a84c2225f0fb50652322487a9f1b413cbf6d5d67ebb28"
+        }
+      }
+    }
+  ]
+}

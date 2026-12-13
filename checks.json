@@ -1,0 +1,20 @@
+[
+  {
+    "id": "handoff",
+    "query": "receipt export",
+    "source": "handbook/handoff.md",
+    "passage": "The query stays in the bundle."
+  },
+  {
+    "id": "freshness",
+    "query": "source freshness",
+    "source": "handbook/freshness.md",
+    "passage": "Run knolo-box verify --strict to reject stale sources."
+  },
+  {
+    "id": "citation",
+    "query": "cite evidence",
+    "source": "handbook/citation.md",
+    "passage": "It does not certify your answer."
+  }
+]
